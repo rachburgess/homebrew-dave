@@ -1,4 +1,4 @@
-  class Dave < Formula
+class Dave < Formula
   include Language::Python::Virtualenv
 
   desc "Dave scientific command-line calculator"
@@ -9,9 +9,18 @@
 
   depends_on "cffi"
   depends_on "numpy"
-  depends_on "python-lxml"
   depends_on "python@3.12"
   depends_on "scipy"
+
+  resource "lxml" do
+    url ""
+    sha256 ""
+  end
+
+  resource "lxml" do
+    url ""
+    sha256 ""
+  end
 
   resource "pandas" do
     url "https://files.pythonhosted.org/packages/3c/09/de1a750767d6884efb0aabaed17931d547cecb121f09b0a00b2e3250b377/pandas-3.1.2-cp312-cp312-macosx_11_0_arm64.whl"
