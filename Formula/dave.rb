@@ -2,7 +2,7 @@ class Dave < Formula
   include Language::Python::Virtualenv
 
   desc "Dave scientific command-line calculator"
-  homepage "https://https://github.com"
+  homepage "https://github.com"
   url "https://files.pythonhosted.org/packages/eb/1c/c88c09589ac437adfa132cd69e5e2f81e1948036c253cdcbbb428758645d/calculator_dave-1.0.3.tar.gz"
   sha256 "bce2751dc71ded6bb71355e04f61a31813455a903cf8ac8aaa0acab61ad75426"
   license "MIT"
@@ -12,24 +12,19 @@ class Dave < Formula
   depends_on "python@3.12"
   depends_on "scipy"
 
-  resource "lxml" do
-    url ""
-    sha256 ""
+  resource "curl-cffi" do
+    url "https://files.pythonhosted.org/packages/b7/09/f1ca35bf6b023a07c87392c766dbb031b0f97634574cac14048f407dfec8/curl_cffi-0.17.1-cp310-abi3-macosx_11_0_arm64.whl"
+    sha256 "0750e2108a9feb614ebeaadba304b864b7cc89a24dcccd1bafd61e6205c02805"
   end
 
   resource "lxml" do
-    url ""
-    sha256 ""
+    url "https://files.pythonhosted.org/packages/0b/77/72079f7cdbce15378a5a615cb2ea6b9b6e94a6e5ad5ca6a1d9cc74693746/lxml-6.2.1-cp312-cp312-macosx_10_13_universal2.whl"
+    sha256 "55b9e8ce2531603df4e7e82b2b9a8a9bbd76280cc690e305833e639e0824d85e"
   end
 
   resource "pandas" do
     url "https://files.pythonhosted.org/packages/3c/09/de1a750767d6884efb0aabaed17931d547cecb121f09b0a00b2e3250b377/pandas-3.1.2-cp312-cp312-macosx_11_0_arm64.whl"
     sha256 "88f565b046befa51b6729a4c1e919302209cf4026ef0414264f01514842b0984"
-  end
-
-  resource "curl-cffi" do
-    url "https://files.pythonhosted.org/packages/b7/09/f1ca35bf6b023a07c87392c766dbb031b0f97634574cac14048f407dfec8/curl_cffi-0.17.1-cp310-abi3-macosx_11_0_arm64.whl"
-    sha256 "0750e2108a9feb614ebeaadba304b864b7cc89a24dcccd1bafd61e6205c02805"
   end
 
   resource "beautifulsoup4" do
