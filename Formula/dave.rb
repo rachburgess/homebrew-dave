@@ -2,14 +2,26 @@
   include Language::Python::Virtualenv
 
   desc "Dave scientific command-line calculator"
-  homepage "https://github.com"
+  homepage "https://https://github.com"
   url "https://files.pythonhosted.org/packages/eb/1c/c88c09589ac437adfa132cd69e5e2f81e1948036c253cdcbbb428758645d/calculator_dave-1.0.3.tar.gz"
   sha256 "bce2751dc71ded6bb71355e04f61a31813455a903cf8ac8aaa0acab61ad75426"
   license "MIT"
 
+  depends_on "cffi"
   depends_on "numpy"
+  depends_on "python-lxml"
   depends_on "python@3.12"
   depends_on "scipy"
+
+  resource "pandas" do
+    url "https://files.pythonhosted.org/packages/3c/09/de1a750767d6884efb0aabaed17931d547cecb121f09b0a00b2e3250b377/pandas-3.1.2-cp312-cp312-macosx_11_0_arm64.whl"
+    sha256 "88f565b046befa51b6729a4c1e919302209cf4026ef0414264f01514842b0984"
+  end
+
+  resource "curl-cffi" do
+    url "https://files.pythonhosted.org/packages/b7/09/f1ca35bf6b023a07c87392c766dbb031b0f97634574cac14048f407dfec8/curl_cffi-0.17.1-cp310-abi3-macosx_11_0_arm64.whl"
+    sha256 "0750e2108a9feb614ebeaadba304b864b7cc89a24dcccd1bafd61e6205c02805"
+  end
 
   resource "beautifulsoup4" do
     url "https://files.pythonhosted.org/packages/43/65/318323f98dbee45d42dff61d8f047181bc6f2268a9068cfad035a46be5af/beautifulsoup4-4.15.0.tar.gz"
@@ -22,20 +34,12 @@
     sha256 "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
   end
 
-  resource "cffi" do
-    url "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz"
-    sha256 "dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be"
-  end
 
   resource "charset-normalizer" do
     url "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz"
     sha256 "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff"
   end
 
-  resource "curl-cffi" do
-    url "https://files.pythonhosted.org/packages/f9/9f/6768cb0e1d4925ae3e6414d55bbe0292d8bdbf48168f49da79c8a0b36d83/curl_cffi-0.17.1.tar.gz"
-    sha256 "ff04c638ce020e3b2925184f83aa7ef8039557b94c0e3dacf39cc6040a59f254"
-  end
 
   resource "deep-translator" do
     url "https://files.pythonhosted.org/packages/7d/03/8fa7635c729a01de71151894cdf002ad6d245bfd6d1a731da864cf534dcf/deep_translator-1.11.4.tar.gz"
@@ -47,10 +51,6 @@
     sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
-  resource "lxml" do
-    url "https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz"
-    sha256 "6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6"
-  end
 
   resource "markdown-it-py" do
     url "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz"
@@ -68,10 +68,6 @@
   end
 
 
-  resource "pandas" do
-    url "https://files.pythonhosted.org/packages/8e/1c/c72c50f6da0283a55096f004c67ecf8f4523eae4dc97fe2b124332ba58f6/pandas-3.1.2.tar.gz"
-    sha256 "66c6613dbc2b5e47c1e716d8b74e78849e19ec8ef61b60d4752e725bf61e758b"
-  end
 
   resource "peewee" do
     url "https://files.pythonhosted.org/packages/6f/85/8142c26b9942e2993fdcd9163089a8531ac255aecef1ca4cc1b611e8d193/peewee-4.5.3.tar.gz"
