@@ -3,7 +3,7 @@
 
   desc "Dave scientific command-line calculator"
   homepage "https://github.com"
-  url "https://pythonhosted.org"
+  url "https://files.pythonhosted.org/packages/eb/1c/c88c09589ac437adfa132cd69e5e2f81e1948036c253cdcbbb428758645d/calculator_dave-1.0.3.tar.gz"
   sha256 "bce2751dc71ded6bb71355e04f61a31813455a903cf8ac8aaa0acab61ad75426"
   license "MIT"
 
