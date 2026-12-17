@@ -4,7 +4,7 @@ class Dave < Formula
   desc "Scientific command-line calculator"
   homepage "https://github.com/rachburgess/Dave"
   url "https://github.com/rachburgess/Dave/archive/refs/tags/v1.0.4.tar.gz"
-  sha256 "05623fd78ea9f566e0db34dc0c3f72d10767512e1aa4619e9a02f110b5399590"
+  sha256 "e728d96318b4e16af76928d4c5b01ed0eb57cb4a87a507c4f0d6a26d4579070d"
   license "MIT"
 
   depends_on "python@3.14"
